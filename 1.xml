@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <krpano>
   <image>
-    <sphere url="panorama.jpg" />
+    <sphere url="1.jpg" />
   </image>
 </krpano>
