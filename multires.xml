@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+  <image>
+    <cube url="tiles/pano_%s_%l_%v_%h.jpg" multires="256,256,512" />
+  </image>
+</krpano>
